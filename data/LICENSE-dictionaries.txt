@@ -1,0 +1,8 @@
+TYPE.DATA frequency dictionaries (words.js)
+Source: FrequencyWords by Hermit Dave, 2018 English and Russian frequency lists, derived from OpenSubtitles2018 (OPUS).
+https://github.com/hermitdave/FrequencyWords/tree/master/content/2018
+https://opus.nlpl.eu/OpenSubtitles2018.php
+Changes: selected frequent alphabetic words, filtered vocabulary, removed counts and converted the lists to JavaScript.
+The original lists and these adapted dictionaries are distributed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+No endorsement by the source authors is implied.
